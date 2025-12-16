@@ -1,0 +1,13 @@
+We are looking for a Junior AI Engineer to join our team.
+
+Requirements:
+- Strong knowledge of Python programming
+- Experience with machine learning and NLP techniques
+- Familiarity with scikit-learn and text processing
+- Understanding of data preprocessing and feature extraction
+- Ability to work with real-world datasets
+
+Nice to have:
+- Experience with Flask or REST APIs
+- Knowledge of computer vision
+- Interest in AI-powered products

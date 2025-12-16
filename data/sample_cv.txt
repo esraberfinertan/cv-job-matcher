@@ -1,0 +1,5 @@
+Computer Engineering graduate with hands-on experience in Python-based software development and applied artificial intelligence projects. Experienced in natural language processing, text analysis, and image processing.
+
+Worked on AI-driven applications including NLP-based content generation and computer vision projects. Familiar with data preprocessing, feature extraction, and similarity analysis techniques.
+
+Strong programming background in Python, C#, SQL, and experience with machine learning libraries such as scikit-learn. Interested in AI-powered products and data-driven problem solving.
